@@ -1,1 +1,1 @@
-Welcome to the specmate wiki!
+Documentation of Group 7
