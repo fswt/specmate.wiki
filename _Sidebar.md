@@ -1,6 +1,6 @@
 # Sprint 1
 ## Code
-* [Object diagram](https://github.com/fswt/specmate/wiki/_new?wiki%5Bname%5D=_Sidebar)
+* [Object diagram](https://github.com/fswt/specmate/wiki/Object-diagram)
 
 # Sprint 2
 
