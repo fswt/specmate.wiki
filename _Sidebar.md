@@ -1,7 +1,7 @@
 # Sprint 1
 ## Code
 * [Object diagram](https://github.com/fswt/specmate/wiki/Object-diagram)
-
+* [Data Flow Graph](https://github.com/fswt/specmate/wiki/Data-Flow-Graph)
 # Sprint 2
 
 # How To
