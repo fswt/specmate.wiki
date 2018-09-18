@@ -1,0 +1,6 @@
+- run system
+  - what is it about
+- code structure
+  - how do you collaborate -> who did what, what have you done; how the team devided the task
+  - show all the information we have
+- Scrum Standup questions
