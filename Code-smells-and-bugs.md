@@ -1,5 +1,5 @@
-CODE SMELLS
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+## CODE SMELLS
+
 * Unexpected empty source					|19|	No problem because the cust wants a style like that
 * Remove this redundant "undefined" 				||	Probably reasonable to resolve that
 * Remove this useless assignment to local variable "index".	||	Take a look at lines after index declaration -> did they forget to use the variable there?
@@ -15,10 +15,10 @@ doesn't duplicate the one on line 171.
 * Update or refactor this function so that its implementation 	||	code duplication; input/output
 doesn't duplicate the one on line 83.				
 * Remove this useless assignment to local variable "extras".	||	for later use?; but event then -> remove
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
-BUGS
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+## BUGS
+
 Replace this <i> tag by <em>					||	what is the i tag used for here?; shortcut for some styling?
 Move this array "sort" operation to a separate statement.	||	as changed fields is thrown away afterwards do not change?
 									why do they return a global variable?
