@@ -9,7 +9,7 @@
 doesn't duplicate the one on line 18
 * Remove this useless assignment to local variable "target" 	||	variables not used; is this method even needed?
 etc. in onDropModel
-* WFT means el?							||	rename?
+* what means el?							||	rename?
 * Update or refactor this function so that its implementation 	||	code duplication; lamda to named function?
 doesn't duplicate the one on line 171.			
 * Update or refactor this function so that its implementation 	||	code duplication; input/output
